@@ -1,0 +1,8 @@
+gradio
+pymupdf
+nltk
+networkx
+pandas
+numpy
+
+
